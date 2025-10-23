@@ -2,7 +2,6 @@
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
 ![CustomTkinter](https://img.shields.io/badge/GUI-CustomTkinter-gold.svg)
-![License](https://img.shields.io/badge/License-Academic-green.svg)
 
 Colección elegante de proyectos académicos para el curso de Lenguajes y Autómatas de la Universidad Rafael Landívar 2025.
 
@@ -48,47 +47,6 @@ Herramienta web avanzada para crear, probar y validar expresiones regulares.
 - Casos de prueba integrados
 - **🌐 Acceso Web**: [proyectoregex.onrender.com](https://proyectoregex.onrender.com/)
 
-## 🛠️ Instalación
-
-### Requisitos Previos
-- Python 3.8 o superior
-- pip (gestor de paquetes de Python)
-
-### Instalación Rápida
-
-```bash
-# Clonar el repositorio
-git clone https://github.com/carloshugoeg/CalculadoraProposiciones.git
-
-# Navegar al directorio
-cd CalculadoraProposiciones
-
-# Instalar dependencias
-pip install customtkinter pillow
-
-# Ejecutar el launcher principal
-python main_launcher.py
-```
-
-### Instalación con Entorno Virtual (Recomendado)
-
-```bash
-# Crear entorno virtual
-python -m venv venv
-
-# Activar entorno virtual (Windows)
-venv\Scripts\activate
-
-# Activar entorno virtual (Linux/Mac)
-source venv/bin/activate
-
-# Instalar dependencias
-pip install customtkinter pillow
-
-# Ejecutar aplicación
-python main_launcher.py
-```
-
 ## 🎯 Uso
 
 1. **Ejecutar el Launcher**: `python main_launcher.py`
@@ -129,20 +87,6 @@ All_Projects/
 ## 👥 Contribuciones
 
 Este es un proyecto académico desarrollado para el curso de Lenguajes y Autómatas 2025 en la Universidad Rafael Landívar.
-
-### Desarrollo Local
-
-1. Fork del repositorio
-2. Crear rama de feature (`git checkout -b feature/nueva-funcionalidad`)
-3. Commit de cambios (`git commit -am 'Agregar nueva funcionalidad'`)
-4. Push a la rama (`git push origin feature/nueva-funcionalidad`)
-5. Crear Pull Request
-
-## 📄 Licencia
-
-Proyecto académico - Universidad Rafael Landívar 2025
-
-## 📞 Contacto
 
 **Universidad Rafael Landívar**
 - Curso: Lenguajes y Autómatas
